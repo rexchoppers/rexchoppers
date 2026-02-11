@@ -25,10 +25,12 @@ Docker • Kubernetes • Terraform • GitHub Actions • GitLab CI • NGINX �
 ![AWS Developer Associate](https://img.shields.io/badge/AWS-Developer_Associate-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
 ![AWS AI Practitioner](https://img.shields.io/badge/AWS-AI_Practitioner-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
 ![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
+
 **AWS Certified Developer - Associate** • *Aug 2025 - Aug 2028*  
 **AWS Certified AI Practitioner** • *Apr 2025 - Apr 2028*  
 **AWS Certified Cloud Practitioner** • *Jun 2024 - Aug 2028*  
 **BCS Level 3 Certificate in Software Development Context and Methodologies**  
 **BCS Level 3 Certificate in Programming**
+
 ---
 *14 years programming experience • Open University BSc Computing & IT student • Senior Full Stack Engineer @LocalStack*
