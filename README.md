@@ -33,4 +33,4 @@ Docker • Kubernetes • Terraform • GitHub Actions • GitLab CI • NGINX �
 **BCS Level 3 Certificate in Programming**
 
 ---
-*14 years programming experience • Open University BSc Computing & IT student • Senior Full Stack Engineer @LocalStack*
+*14 years programming experience • Open University BSc Computing & IT student • Senior Full Stack Engineer @LocalStack* • MBCS
