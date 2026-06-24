@@ -10,7 +10,7 @@
 ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ### Frontend
-React • Angular • Next.js • React Native • Flutter • Ionic • HTML/CSS
+React • Angular • Next.js • React Native • Flutter • Ionic
 ### Backend & Frameworks
 Laravel • NestJS • Flask • .NET • Express
 ### Databases & Caching
